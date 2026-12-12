@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — Roguelike Storm Deckbuilder</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="backdrop" aria-hidden="true">
+  <div class="sky-glow"></div>
+  <div id="lighthouse-layer"></div>
+  <svg class="wave wave-back" viewBox="0 0 1440 180" preserveAspectRatio="none">
+    <path d="M0,70 C240,120 480,20 720,75 C960,130 1200,30 1440,75 L1440,180 L0,180 Z"/>
+  </svg>
+  <svg class="wave wave-mid" viewBox="0 0 1440 160" preserveAspectRatio="none">
+    <path d="M0,90 C280,35 540,135 840,75 C1080,25 1280,105 1440,65 L1440,160 L0,160 Z"/>
+  </svg>
+  <svg class="wave wave-front" viewBox="0 0 1440 130" preserveAspectRatio="none">
+    <path d="M0,55 C200,95 450,25 760,65 C1060,105 1260,35 1440,60 L1440,130 L0,130 Z"/>
+  </svg>
+</div>
+
+<div id="app" role="application" aria-label="Lanternfall roguelike deckbuilder"></div>
+<div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+<p id="sr-status" class="sr-only" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
